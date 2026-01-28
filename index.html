@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vladislav | Creative Portfolio</title>
+    <meta name="description"
+        content="Vladislav's portfolio showcasing design and development projects.">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Vladislav Nedbailo</div>
+
+        <button class="hamburger" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#what-i-do">Capabilities</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="hero">
+        <div class="hero-text">
+            <h1>Building the <br><span class="highlight">Digital Future.</span></h1>
+            <p>I'm Vladislav, a creative developer designing high-impact interfaces for the next
+                generation of web apps.</p>
+            <a href="#portfolio" class="cta-button">View Work</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?q=80&w=2070&auto=format&fit=crop"
+                alt="Futuristic workspace">
+        </div>
+    </header>
+
+    <section class="what-i-do" id="what-i-do">
+        <h2 class="section-title">Capabilities</h2>
+
+        <div class="services-container">
+            <article class="service-card">
+                <h3>UI Engineering</h3>
+                <p>Component-driven development using modern frameworks to create scalable design
+                    systems.</p>
+            </article>
+            <article class="service-card">
+                <h3>Interactive Design</h3>
+                <p>Immersive experiences with WebGL and micro-interactions that delight users.</p>
+            </article>
+            <article class="service-card">
+                <h3>Full Stack</h3>
+                <p>Robust backend solutions seamlessly integrated with high-performance frontends.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+        <h2 class="section-title">Selected Projects</h2>
+
+        <div class="portfolio-container">
+            <article class="portfolio-card">
+                <div class="portfolio-img">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=2070&auto=format&fit=crop"
+                        alt="Cyberpunk Interface">
+                </div>
+                <div class="portfolio-info">
+                    <h3>Neon Nexus</h3>
+                    <p>Dashboard UI • 2024</p>
+                </div>
+            </article>
+            <article class="portfolio-card">
+                <div class="portfolio-img">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1964&auto=format&fit=crop"
+                        alt="Abstract 3D Art">
+                </div>
+                <div class="portfolio-info">
+                    <h3>Vortex Brand</h3>
+                    <p>Identity System • 2024</p>
+                </div>
+            </article>
+            <article class="portfolio-card">
+                <div class="portfolio-img">
+                    <img src="https://images.unsplash.com/photo-1515630278258-407f66498911?q=80&w=1998&auto=format&fit=crop"
+                        alt="Coding Screen">
+                </div>
+                <div class="portfolio-info">
+                    <h3>Code Stream</h3>
+                    <p>Dev Tool • 2025</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="section-title">Initialize Contact</h2>
+        <form id="contact-form">
+            <div class="form-group">
+                <label for="name">ID / Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter identification"
+                    required>
+            </div>
+            <div class="form-group">
+                <label for="email">Comms Link / Email</label>
+                <input type="email" id="email" name="email" placeholder="user@domain.com" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Transmission</label>
+                <textarea id="message" name="message" rows="5" placeholder="Enter message data..."
+                    required></textarea>
+            </div>
+            <button type="submit" class="cta-button" style="width: 100%; margin-top: 1rem;">Transmit
+                Data</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year">2025</span> Vladislav Portfolio. System Online.</p>
+    </footer>
+
+
+
+</body>
+
+</html>
